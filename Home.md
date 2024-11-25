@@ -15,7 +15,7 @@ Enlace a incidencias reportadas: https://github.com/jameshell/PruebasAutomatizad
 # Descripción de las estrategias usadas
 ## Pool de datos a-priori
 
-Para la estrategia **pool de datos a-priori**, se crea un script en node.js donde se hace un llamado a la API de mockaroo se genera un pool de datos estos luego se mueven a la carpeta fixtures. 
+Para la estrategia **pool de datos a-priori**, se crea un script en node.js donde se hace un llamado a la API de mockaroo se genera un pool de datos antes de ejecutar cypress, luego se mueven los archivos a la carpeta fixtures. 
 
 El nombre del archivo es ```apriori-gen.js```
 
