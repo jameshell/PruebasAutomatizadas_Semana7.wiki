@@ -17,9 +17,12 @@ Enlace a incidencias reportadas: https://github.com/jameshell/PruebasAutomatizad
 
 Para la estrategia **pool de datos a-priori**, se crea un script en node.js donde se hace un llamado a la API de mockaroo se genera un pool de datos antes de ejecutar cypress, luego se mueven los archivos a la carpeta fixtures. 
 
-El nombre del archivo es ```apriori-gen.js```
+El nombre del archivo del script es: ```apriori-gen.js```
 
-La solicitud de los datos para la generacion de datos apriori es la sigiente:
+Nombre de los archivos generados: ```members.json``` ```mockData.json``` ```page.json```
+
+
+Un ejemplo de la solicitud de los datos para la generacion de datos apriori es la sigiente:
 ```
  const mockarooSchema = [
   { name: "id", type: "Row Number" },
@@ -46,7 +49,7 @@ La estrategia **pool de datos (pseudo) aleatorio dinámico** trabajamos directam
     });
 ```
 ## Escenario aleatorio
-Para la estrategia **escenario aleatorio** hicimos uso de faker de difierente formas haciendo uso de diferentes funciones de la libreria como el siguiente ejemplo
+Para la estrategia **escenario aleatorio** hicimos uso de faker de difierente formas haciendo uso de diferentes funciones de la libreria como el siguiente ejemplo:
 ```
 function longDescrption(longDesc = 500){
   
